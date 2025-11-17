@@ -1,0 +1,67 @@
+.venv
+data
+*.json
+*.csv
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg
+*.egg-info/
+.env/
+venv/
+env/
+pip-wheel-metadata/
+.tox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.venv/
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+*.DS_Store
+Thumbs.db
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Virtual environment files
+.env
+venv
+env
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Sensitive information
+.env
+config.ini
+config.json
+secrets.py
